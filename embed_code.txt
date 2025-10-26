@@ -1,0 +1,8 @@
+Video URL:
+https://safeedbarfi.github.io/player/?list=https://raw.githubusercontent.com/safeedbarfi/e536747e3c66cf94/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://safeedbarfi.github.io/player/?list=https://raw.githubusercontent.com/safeedbarfi/e536747e3c66cf94/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Thumbnail URL:
+https://i.ibb.co/Wpdhj0KD/Toonworld4all-Pokemon-S15-E44-Ash-Iris-and-Trip-Then-there-were-three-1080p-HEVC-10bit-JIO-WEB-DL-Mu.jpg
